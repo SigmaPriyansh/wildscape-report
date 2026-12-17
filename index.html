@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WILDSCAPE // Project Report — Sanjay Gandhi National Park</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="report.css">
+</head>
+<body>
+
+    <!-- =========================================================
+         STICKY TOP COMMAND BAR
+    ========================================================== -->
+    <header class="navbar" id="topNav">
+        <div class="nav-inner">
+            <a href="#overview" class="nav-brand">WILDSCAPE // REPORT</a>
+
+            <nav class="nav-center" aria-label="Report Sections">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#overview" class="nav-link active" data-section="overview">Overview</a></li>
+                    <li><a href="#process" class="nav-link" data-section="process">Process</a></li>
+                    <li><a href="#system" class="nav-link" data-section="system">System</a></li>
+                    <li><a href="#review" class="nav-link" data-section="review">Review</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" id="downloadPdfBtn" class="btn-outline">DOWNLOAD PDF</button>
+                <button type="button" class="btn-solid launch-trigger">LAUNCH SITE</button>
+                <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle section menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =========================================================
+             BAND 1 (WHITE): HERO + 01 / OBJECTIVE
+        ========================================================== -->
+        <section id="overview" class="band band-white hero-band">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-left">
+                        <span class="section-tag">01 / OBJECTIVE</span>
+                        <h1 class="hero-title">SANJAY GANDHI NATIONAL PARK: DIGITAL ECOLOGY REPORT</h1>
+                        <p class="hero-lead">
+                            A digital initiative documenting Mumbai's protected urban wilderness through remote sensing, live meteorological telemetry, and verified conservation data.
+                        </p>
+                        <div class="objective-body">
+                            <p>
+                                Sanjay Gandhi National Park (SGNP) is one of the very few major national parks in the world located entirely within a megacity of over 20 million people. While millions visit for recreation, public awareness of its <strong>&#8377;15 lakh crore ecosystem valuation</strong>, freshwater catchments, medicinal flora, and nocturnal leopard coexistence remains limited.
+                            </p>
+                            <p>
+                                <strong>Wildscape</strong> replaces static charts with an interactive, live-data web application engineered to educate citizens remotely, model wildlife activity from real-time Borivali weather, and encourage structured citizen-science sighting logs.
+                            </p>
+                        </div>
+                    </div>
+
+                    <aside class="stat-dark-card" aria-label="Verified SGNP Key Metrics">
+                        <div class="stat-dark-grid">
+                            <div class="stat-cell">
+                                <span class="stat-val">&#8377;15L CRORE</span>
+                                <span class="stat-lbl">ESTIMATED ECOSYSTEM VALUE</span>
+                            </div>
+                            <div class="stat-cell">
+                                <span class="stat-val">103.84 SQ KM</span>
+                                <span class="stat-lbl">PROTECTED FOREST COVER</span>
+                            </div>
+                            <div class="stat-cell">
+                                <span class="stat-val">&minus;2.56&deg;C</span>
+                                <span class="stat-lbl">AMBIENT COOLING IMPACT</span>
+                            </div>
+                            <div class="stat-cell">
+                                <span class="stat-val">2 LAKES</span>
+                                <span class="stat-lbl">TULSI &amp; VIHAR CATCHMENTS</span>
+                            </div>
+                        </div>
+                        <div class="stat-dark-footer">
+                            COORDINATES: 19.22&deg; N, 72.91&deg; E // VERIFIED STUDY METRICS
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BAND 2 (LIGHT GREY): 02 / MATERIALS & 03 / MODEL DIMENSIONS
+        ========================================================== -->
+        <section class="band band-grey">
+            <div class="container">
+                <div class="split-2-1">
+
+                    <!-- 02 / MATERIALS -->
+                    <div class="block-materials">
+                        <div class="section-head">
+                            <span class="section-tag">02 / MATERIALS</span>
+                        </div>
+                        <div class="materials-grid">
+                            <article class="mini-white-card">
+                                <h3>HARDWARE</h3>
+                                <ul>
+                                    <li>Windows Laptop (Dev &amp; QA)</li>
+                                    <li>Mobile Viewport Test Device</li>
+                                    <li>Internet Connection (API)</li>
+                                </ul>
+                            </article>
+
+                            <article class="mini-white-card">
+                                <h3>TOOLS</h3>
+                                <ul>
+                                    <li>Visual Studio Code</li>
+                                    <li>Git &amp; GitHub Control</li>
+                                    <li>Browser DevTools</li>
+                                </ul>
+                            </article>
+
+                            <article class="mini-white-card">
+                                <h3>TECH STACK</h3>
+                                <ul>
+                                    <li>Semantic HTML5</li>
+                                    <li>Modular CSS3 &amp; Grid</li>
+                                    <li>External Vanilla JS (ES6+)</li>
+                                </ul>
+                            </article>
+
+                            <article class="mini-white-card">
+                                <h3>DATA SOURCES</h3>
+                                <ul>
+                                    <li>Open-Meteo Live API</li>
+                                    <li>Google Forms Sighting Logs</li>
+                                    <li>IIT-B, ZSI &amp; CSR Audits</li>
+                                </ul>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- 03 / MODEL DIMENSIONS -->
+                    <div class="block-dimensions">
+                        <div class="section-head">
+                            <span class="section-tag">03 / MODEL DIMENSIONS</span>
+                        </div>
+                        <div class="dimensions-box">
+                            <div class="device-row">
+                                <div class="device-item">
+                                    <svg class="device-svg" viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                                        <rect x="4" y="4" width="40" height="26" rx="3"/>
+                                        <line x1="16" y1="36" x2="32" y2="36"/>
+                                        <line x1="24" y1="30" x2="24" y2="36"/>
+                                    </svg>
+                                    <span class="device-px">1280PX+</span>
+                                    <span class="device-name">Desktop / Projector</span>
+                                </div>
+
+                                <div class="device-item">
+                                    <svg class="device-svg" viewBox="0 0 36 44" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                                        <rect x="4" y="3" width="28" height="38" rx="4"/>
+                                        <line x1="15" y1="36" x2="21" y2="36"/>
+                                    </svg>
+                                    <span class="device-px">768PX</span>
+                                    <span class="device-name">Tablet Layout</span>
+                                </div>
+
+                                <div class="device-item">
+                                    <svg class="device-svg" viewBox="0 0 28 44" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                                        <rect x="4" y="3" width="20" height="38" rx="4"/>
+                                        <line x1="11" y1="36" x2="17" y2="36"/>
+                                    </svg>
+                                    <span class="device-px">320PX</span>
+                                    <span class="device-name">Mobile Viewport</span>
+                                </div>
+                            </div>
+                            <p class="dimension-note">
+                                <strong>Digital Footprint:</strong> 5 interconnected web modules (Home, Explore, Habitats, Know More, About) + 1 standalone Report Dossier with adaptive CSS breakpoints.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BAND 3 (WHITE): 04 / METHOD & ARCHITECTURE
+        ========================================================== -->
+        <section id="process" class="band band-white">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">04 / METHOD &amp; ARCHITECTURE</span>
+                    <span class="pipeline-hint">CLICK ANY NODE TO INSPECT LOGIC</span>
+                </div>
+
+                <!-- Interactive 4-Step Pipeline -->
+                <div class="pipeline-row" role="tablist" aria-label="Telemetry Pipeline Stages">
+                    <button type="button" class="pipe-node pipe-light active" data-step="api" role="tab" aria-selected="true">
+                        OPEN-METEO API
+                    </button>
+                    <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+                    <button type="button" class="pipe-node pipe-dark" data-step="js" role="tab" aria-selected="false">
+                        ASYNC JS ENGINE
+                    </button>
+                    <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+                    <button type="button" class="pipe-node pipe-light" data-step="model" role="tab" aria-selected="false">
+                        BEHAVIORAL MODEL
+                    </button>
+                    <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+                    <button type="button" class="pipe-node pipe-dark" data-step="ui" role="tab" aria-selected="false">
+                        LIVE DASHBOARD
+                    </button>
+                </div>
+
+                <!-- Interactive Step Inspector -->
+                <div class="pipeline-detail-box" id="pipelineDetailBox" role="tabpanel">
+                    <span class="mono-label" id="pipeDetailTag">STAGE 01 // METEOROLOGICAL INPUT</span>
+                    <p id="pipeDetailText">
+                        Queries live Borivali (19.22&deg; N, 72.91&deg; E) temperature and atmospheric readings directly from the free, non-commercial Open-Meteo API with zero API key overhead.
+                    </p>
+                </div>
+
+                <!-- 5-Step Build Methodology -->
+                <ol class="method-steps">
+                    <li>
+                        <strong>Ecological Research &amp; Verification:</strong> Cross-checked SGNP valuation figures, lake catchments, documented medicinal flora, and corporate CSR audits so zero fabricated data entered the codebase.
+                    </li>
+                    <li>
+                        <strong>UI/UX Architecture:</strong> Designed distinct functional moods—editorial dark minimalism for core exploration, dark glassmorphism for the Know More archive, and a print-ready Swiss monochrome theme for this dossier.
+                    </li>
+                    <li>
+                        <strong>Modular HTML &amp; Responsive CSS:</strong> Built semantic multi-page templates paired with Flexbox, CSS Grid, and targeted media queries for phones, laptops, and classroom projectors.
+                    </li>
+                    <li>
+                        <strong>External JavaScript Engineering:</strong> Separated all interactive logic into external scripts covering live species filtering, ethnobotanical modals, session attribution notices, and async weather telemetry.
+                    </li>
+                    <li>
+                        <strong>Quality Audit &amp; Deployment:</strong> Cleaned test logs, verified every link and modal state, and deployed both the primary platform and standalone report to free-tier static cloud hosting.
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BAND 4 (LIGHT GREY): 05 / COSTING & 06 / DURATIONS
+        ========================================================== -->
+        <section class="band band-grey">
+            <div class="container">
+                <div class="split-equal">
+
+                    <!-- 05 / COSTING -->
+                    <div>
+                        <div class="section-head">
+                            <span class="section-tag">05 / COSTING</span>
+                        </div>
+                        <div class="table-wrap">
+                            <table class="report-table costing-table">
+                                <thead>
+                                    <tr>
+                                        <th>RESOURCE CATEGORY</th>
+                                        <th class="align-right">COST (INR)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Development Tools (VS Code, Git, HTML/CSS/JS)</td>
+                                        <td class="align-right mono-cell">&#8377;0</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Live Meteorological Data (Open-Meteo API)</td>
+                                        <td class="align-right mono-cell">&#8377;0</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Static Cloud Hosting &amp; Deployment</td>
+                                        <td class="align-right mono-cell">&#8377;0</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Physical Consumables (Cardboard, Print Waste)</td>
+                                        <td class="align-right mono-cell">&#8377;0</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr class="total-row">
+                                        <td>TOTAL PROJECT COST (ZERO WASTE)</td>
+                                        <td class="align-right mono-cell">&#8377;0</td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                        <p class="small-caption">
+                            *Built using an existing personal laptop and home internet connection with 100% free, open-source software and cloud tiers.
+                        </p>
+                    </div>
+
+                    <!-- 06 / DURATIONS -->
+                    <div>
+                        <div class="section-head">
+                            <span class="section-tag">06 / DURATIONS</span>
+                        </div>
+                        <div class="timeline-card">
+                            <div class="timeline-track">
+                                <div class="timeline-step">
+                                    <span class="t-node">01</span>
+                                    <h4>Research</h4>
+                                    <span class="t-time">Phase 1</span>
+                                    <p>SGNP valuation, flora &amp; CSR fact-checking</p>
+                                </div>
+
+                                <div class="timeline-step">
+                                    <span class="t-node">02</span>
+                                    <h4>Frontend</h4>
+                                    <span class="t-time">Phase 2</span>
+                                    <p>Core UI layouts &amp; responsive grids</p>
+                                </div>
+
+                                <div class="timeline-step">
+                                    <span class="t-node">03</span>
+                                    <h4>Telemetry</h4>
+                                    <span class="t-time">Phase 3</span>
+                                    <p>Open-Meteo API, modals &amp; filters</p>
+                                </div>
+
+                                <div class="timeline-step">
+                                    <span class="t-node">04</span>
+                                    <h4>Deployment</h4>
+                                    <span class="t-time">Phase 4</span>
+                                    <p>QA audit, report dossier &amp; cloud launch</p>
+                                </div>
+                            </div>
+                            <p class="timeline-summary">
+                                Executed iteratively across multi-week planning, coding, ecological auditing, and cross-device testing cycles prior to final live presentation.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BAND 5 (WHITE): 07 / MODEL DETAILS + VERIFIED CSR LEDGER
+        ========================================================== -->
+        <section id="system" class="band band-white">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">07 / MODEL DETAILS (WEBSITE ARCHITECTURE)</span>
+                </div>
+
+                <!-- 5 Page Overview Cards -->
+                <div class="pages-grid">
+                    <article class="page-card">
+                        <span class="page-num">01</span>
+                        <h3>HOME</h3>
+                        <p>Atmospheric landing portal featuring a session-controlled Media Attribution Pop-Up disclosing remote curation upfront.</p>
+                    </article>
+
+                    <article class="page-card">
+                        <span class="page-num">02</span>
+                        <h3>EXPLORE</h3>
+                        <p>Live JavaScript species filter, citizen-science sighting submission form, and real-time Open-Meteo telemetry dashboard.</p>
+                    </article>
+
+                    <article class="page-card">
+                        <span class="page-num">03</span>
+                        <h3>HABITATS</h3>
+                        <p>Editorial habitat breakdown highlighting SGNP forest zones and an After Dark feature on nocturnal leopard coexistence.</p>
+                    </article>
+
+                    <article class="page-card">
+                        <span class="page-num">04</span>
+                        <h3>KNOW MORE</h3>
+                        <p>Glassmorphic hub detailing ₹15L Cr valuation, 4 interactive medicinal flora modals (Palash, Charoli, Bandicoot Berry, Kachnar), and citations.</p>
+                    </article>
+
+                    <article class="page-card">
+                        <span class="page-num">05</span>
+                        <h3>ABOUT</h3>
+                        <p>Monochrome bento brief covering remote field methodology, technical architecture, and the Wildscape 2.0 roadmap.</p>
+                    </article>
+                </div>
+
+                <!-- Verified CSR Ledger -->
+                <div class="sub-section-label">VERIFIED CORPORATE CSR CONSERVATION LEDGER</div>
+                <div class="table-wrap">
+                    <table class="report-table csr-table">
+                        <thead>
+                            <tr>
+                                <th>ORGANIZATION</th>
+                                <th>CONSERVATION PROGRAM</th>
+                                <th>VERIFIED IMPACT</th>
+                                <th class="align-right">STATUS</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>CRISIL FOUNDATION</strong></td>
+                                <td>Miyawaki City Forest (with Nature Forever Society)</td>
+                                <td>1,761 native trees audited at SGNP site (2021 Report)</td>
+                                <td class="align-right"><span class="status-pill">AUDITED</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>SBI LIFE INSURANCE</strong></td>
+                                <td>Bird-Attracting Native Forest (FY 2021&ndash;22)</td>
+                                <td>19,000+ saplings across 100 native species (65,340 sq. ft.)</td>
+                                <td class="align-right"><span class="status-pill">ESTABLISHED</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>DCB BANK LTD.</strong></td>
+                                <td>Assisted Natural Regeneration (Mulund / Khindipada)</td>
+                                <td>6,122 surviving saplings (72.27% survival), 3 trails, 60 signages</td>
+                                <td class="align-right"><span class="status-pill">ACTIVE CARE</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="sources-strip">
+                    <strong>Primary Citations:</strong> 2022 SGNP Economic Valuation Study (IIT-Bombay) &bull; Zoological Survey of India &amp; Dr. Almeida's SGNP Flora Checklist &bull; CRISIL Carbon Sequestration Study (2021) &bull; Nature Forever Society &amp; iNaturewatch Foundation.
+                </p>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BAND 6 (LIGHT GREY / WHITE BORDER): 08 / CONCLUSION
+        ========================================================== -->
+        <section id="review" class="band band-white border-top-hairline">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">08 / CONCLUSION</span>
+                </div>
+
+                <blockquote class="conclusion-block">
+                    Wildscape demonstrates that an interactive web platform powered by verified ecological data and live meteorological telemetry can communicate the value of Sanjay Gandhi National Park with zero physical waste and zero deployment cost—creating an accessible, scalable citizen-science blueprint for urban wildlife awareness.
+                </blockquote>
+
+                <p class="conclusion-sub">
+                    Rather than ending as a static classroom submission, the architecture establishes a foundation for future upgrades including bioacoustic nocturnal call indexing, offline trail sighting caches, and expanded native flora archives.
+                </p>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BAND 7 (DARK CHARCOAL): 09 / DIFFICULTIES & SOLUTIONS
+        ========================================================== -->
+        <section class="band band-charcoal">
+            <div class="container">
+                <div class="section-head head-dark">
+                    <span class="section-tag tag-dark">09 / DIFFICULTIES &amp; ENGINEERING SOLUTIONS</span>
+                </div>
+
+                <div class="difficulties-grid">
+                    <article class="diff-card">
+                        <span class="diff-index">CONSTRAINT 01</span>
+                        <h3>RESTRICTED ACCESS &amp; REMOTE SITE</h3>
+                        <p>
+                            Long travel distance across Mumbai, personal safety protocols, and legal restrictions on entering protected core wildlife zones prevented on-site photography inside SGNP.
+                        </p>
+                        <div class="diff-solution">
+                            <strong>Solution:</strong> Adopted a remote-sensing strategy combining live Borivali satellite weather feeds (Open-Meteo API) with peer-reviewed botanical and economic studies.
+                        </div>
+                    </article>
+
+                    <article class="diff-card">
+                        <span class="diff-index">CONSTRAINT 02</span>
+                        <h3>4K IMAGE AVAILABILITY</h3>
+                        <p>
+                            High-resolution, copyright-free 4K photographs of specific native medicinal flora (such as Charoli and Bandicoot Berry) and elusive nocturnal SGNP species were largely unavailable online.
+                        </p>
+                        <div class="diff-solution">
+                            <strong>Solution:</strong> Curated verified public reference photographs alongside AI-assisted visuals and engineered an upfront Media Attribution Pop-Up on the homepage for complete transparency.
+                        </div>
+                    </article>
+
+                    <article class="diff-card">
+                        <span class="diff-index">CONSTRAINT 03</span>
+                        <h3>ZERO-BUDGET &amp; .COM DOMAIN LIMITS</h3>
+                        <p>
+                            Building strictly on a student zero-rupee budget meant paid cloud subscriptions, premium API plans, and custom <code>.com</code> domain registrations were not financially feasible.
+                        </p>
+                        <div class="diff-solution">
+                            <strong>Solution:</strong> Engineered the entire stack with open-source tools, a free non-commercial weather API, and free-tier static cloud hosting—achieving reliable uptime and smooth performance at &#8377;0.
+                        </div>
+                    </article>
+
+                    <article class="diff-card">
+                        <span class="diff-index">CONSTRAINT 04</span>
+                        <h3>TELEMETRY ENGINEERING PIVOT</h3>
+                        <p>
+                            Early experiments with small-dataset image classification proved unreliable for distinguishing rare wildlife in varied forest lighting conditions.
+                        </p>
+                        <div class="diff-solution">
+                            <strong>Solution:</strong> Pivoted to a deterministic behavioral telemetry model driven by live temperature and local time—guaranteeing consistent, verifiable output without AI misclassification.
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================================
+         BAND 8 (MATTE JET BLACK): TELEPORT LAUNCH DOCK
+    ========================================================== -->
+    <footer class="teleport-dock">
+        <div class="container dock-inner">
+            <div class="dock-meta">
+                <span class="dock-code">READY FOR LIVE SYSTEM HANDOFF // 19.22&deg; N, 72.91&deg; E</span>
+                <p>Exit the documentation dossier and launch the live interactive Wildscape application.</p>
+            </div>
+            <button type="button" class="btn-teleport launch-trigger">
+                TELEPORT TO WILDSCAPE &rarr;
+            </button>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         FULL-SCREEN TELEPORT TRANSITION OVERLAY
+    ========================================================== -->
+    <div id="teleportOverlay" class="teleport-overlay" role="dialog" aria-modal="true" aria-labelledby="teleportHeading" aria-hidden="true">
+        <div class="teleport-box">
+            <span class="teleport-kicker">WILDSCAPE // TELEPORT PROTOCOL</span>
+            <h2 id="teleportHeading" class="teleport-title">ESTABLISHING LIVE UPLINK</h2>
+            <p class="teleport-coords" id="teleportStatus">LOCKING COORDINATES: 19.22&deg; N, 72.91&deg; E (BORIVALI / SGNP)</p>
+            <div class="teleport-bar-track">
+                <div class="teleport-bar-fill" id="teleportBar"></div>
+            </div>
+            <button type="button" id="cancelTeleportBtn" class="teleport-cancel">Cancel Redirect</button>
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="report.js"></script>
+</body>
+</html>
